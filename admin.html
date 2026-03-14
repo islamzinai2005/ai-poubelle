@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WasteBin Vision - Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="admin">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <span>🗑️</span>
+        <div>
+          <strong>WasteBin Vision</strong>
+          <small>AI MONITORING</small>
+        </div>
+      </div>
+
+      <nav>
+        <button class="nav-btn active" data-target="dashboard">Dashboard</button>
+        <button class="nav-btn" data-target="monitoring">Bin Monitoring</button>
+        <button class="nav-btn" data-target="predictions">AI Predictions</button>
+        <button class="nav-btn" data-target="alerts">Alerts</button>
+        <button class="nav-btn" data-target="team">Team Management</button>
+        <button class="nav-btn" data-target="profiles">Cleaner Profiles</button>
+      </nav>
+
+      <div class="sidebar-user">
+        <div>
+          <strong>Administrator</strong>
+          <small>Admin</small>
+        </div>
+        <button id="logoutBtn" class="btn-link">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h1 id="sectionTitle">Admin Dashboard</h1>
+        <span class="live-pill">● Live Monitoring</span>
+      </header>
+
+      <section id="dashboard" class="page-section active">
+        <div class="stats-grid" id="statsCards"></div>
+
+        <div class="two-cols">
+          <article class="card">
+            <div class="card-header"><h3>Bin Status Overview</h3></div>
+            <div id="binOverview" class="list"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-header"><h3>Recent Alerts</h3></div>
+            <div id="recentAlerts" class="list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="monitoring" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>Bin Monitoring</h3></div>
+          <div id="monitoringGrid" class="monitor-grid"></div>
+        </article>
+      </section>
+
+      <section id="predictions" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>Prediction Log</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Bin</th>
+                  <th>Fill Level</th>
+                  <th>AI Label</th>
+                  <th>Confidence</th>
+                </tr>
+              </thead>
+              <tbody id="predictionRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section id="alerts" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>Alert Management</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Bin</th>
+                  <th>Niveau</th>
+                  <th>Message</th>
+                  <th>État</th>
+                  <th>Assigné à</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="alertRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section id="team" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>Cleaning Team Members</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Membre</th>
+                  <th>Email</th>
+                  <th>Team</th>
+                  <th>Disponibilité</th>
+                  <th>Alertes actives</th>
+                  <th>Résolues</th>
+                  <th>Toggle</th>
+                </tr>
+              </thead>
+              <tbody id="teamRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section id="profiles" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>Cleaner Profiles</h3></div>
+          <div id="profileCards" class="profile-grid"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

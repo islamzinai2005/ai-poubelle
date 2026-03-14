@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WasteBin Vision - Connexion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="login" class="login-body">
+  <main class="login-layout">
+    <section class="brand-panel">
+      <div class="brand-card">
+        <div class="logo">🗑️</div>
+        <div>
+          <h1>WasteBin Vision</h1>
+          <p>AI Monitoring System</p>
+        </div>
+      </div>
+
+      <h2>Smart waste management<br>powered by AI Vision</h2>
+      <ul>
+        <li>Suivi en temps réel du niveau de remplissage</li>
+        <li>Génération automatique des alertes</li>
+        <li>Affectation des équipes de nettoyage</li>
+        <li>Historique et reporting</li>
+      </ul>
+      <small>© 2026 WasteBin Vision</small>
+    </section>
+
+    <section class="login-panel">
+      <h2>Welcome back</h2>
+      <p>Connectez-vous à votre compte monitoring</p>
+
+      <form id="loginForm" class="login-form">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@wastebin.ai" required />
+
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" placeholder="••••••" required />
+
+        <button type="submit">Se connecter</button>
+      </form>
+
+      <div class="demo-box">
+        <strong>Comptes de démonstration</strong>
+        <p>Admin: admin@wastebin.ai / admin123</p>
+        <p>Cleaner: cleaner1@wastebin.ai / clean1</p>
+      </div>
+
+      <p id="loginError" class="error-text"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

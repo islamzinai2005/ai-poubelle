@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WasteBin Vision - Cleaner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="cleaner">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <span>🗑️</span>
+        <div>
+          <strong>WasteBin Vision</strong>
+          <small>AI MONITORING</small>
+        </div>
+      </div>
+
+      <nav>
+        <button class="nav-btn active" data-target="cleaner-dashboard">Dashboard</button>
+        <button class="nav-btn" data-target="my-alerts">My Alerts</button>
+        <button class="nav-btn" data-target="my-profile">My Profile</button>
+      </nav>
+
+      <div class="sidebar-user">
+        <div>
+          <strong id="cleanerNameSidebar">Cleaner</strong>
+          <small>Cleaner</small>
+        </div>
+        <button id="logoutBtn" class="btn-link">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h1 id="cleanerTitle">My Dashboard</h1>
+        <span class="live-pill">● Live Monitoring</span>
+      </header>
+
+      <section id="cleaner-dashboard" class="page-section active">
+        <div class="two-cols">
+          <article class="card" id="selfCard"></article>
+          <article class="card">
+            <div class="card-header"><h3>How it works</h3></div>
+            <ul class="helper-list">
+              <li>Les alertes sont créées par l'admin.</li>
+              <li>Vous recevez les alertes assignées à votre team.</li>
+              <li>Changez l'état: en attente → en cours → terminée.</li>
+              <li>Votre disponibilité est visible par l'admin.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="my-alerts" class="page-section">
+        <article class="card">
+          <div class="card-header"><h3>My Assigned Alerts</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Bin</th>
+                  <th>Niveau</th>
+                  <th>Message</th>
+                  <th>État</th>
+                  <th>Mettre à jour</th>
+                </tr>
+              </thead>
+              <tbody id="myAlertRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section id="my-profile" class="page-section">
+        <article class="card" id="myProfileCard"></article>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
